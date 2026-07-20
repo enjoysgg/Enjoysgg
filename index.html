@@ -13,7 +13,13 @@
      <H1 font-size = "50px" color="red">Hello, world!</H1>
      <h1 class="text-center" style="color: rgb(23, 116, 77);background-color: yellow;">Hello, world!</h1>
      <marquee style="color: rgb(23, 116, 77);font-size: 60px;font-family: 'Syne Mono', monospace;">Hello, 你好嗎!</marquee>
-     
+     <button id="add-to-cart-btn" type="button">加入購物車</button>
+
+     <script>
+       document.getElementById("add-to-cart-btn").addEventListener("click", function () {
+         alert("您已將商品加入購物車");
+       });
+     </script>
 
   </body>
 </html>
